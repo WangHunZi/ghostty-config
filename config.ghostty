@@ -1,0 +1,76 @@
+keybind = ctrl+1=goto_tab:1
+keybind = ctrl+2=goto_tab:2
+keybind = ctrl+3=goto_tab:3
+keybind = ctrl+4=goto_tab:4
+keybind = ctrl+5=goto_tab:5
+keybind = ctrl+6=goto_tab:6
+keybind = ctrl+7=goto_tab:7
+keybind = ctrl+8=goto_tab:8
+keybind = ctrl+9=goto_tab:9
+
+# Font
+font-family = FiraCode Nerd Font Mono
+font-size = 14
+font-thicken = false
+
+# Light theme (matching nvim quiet light)
+background = f8f7ff
+foreground = 333344
+cursor-color = 7c5cfc
+cursor-style = block
+selection-background = c8c4ff
+selection-foreground = 1a1a2e
+bold-is-bright = false
+
+palette = 0=#333344
+palette = 1=#cc4444
+palette = 2=#448844
+palette = 3=#b8700d
+palette = 4=#5566cc
+palette = 5=#9944bb
+palette = 6=#3b8ea5
+palette = 7=#9999aa
+palette = 8=#666677
+palette = 9=#dd6666
+palette = 10=#66aa66
+palette = 11=#ddaa33
+palette = 12=#7788dd
+palette = 13=#bb66dd
+palette = 14=#55bbcc
+palette = 15=#ccccdd
+
+# Scrollback for embedded dev logs
+scrollback-limit = 100000
+
+# Alt key for nvim
+macos-option-as-alt = true
+
+# Window
+window-padding-x = 12
+window-padding-y = 8
+window-decoration = true
+window-theme = light
+
+# Extra keybinds
+keybind = cmd+shift+enter=new_tab
+keybind = cmd+left=previous_tab
+keybind = cmd+right=next_tab
+
+
+# Selection
+copy-on-select = clipboard
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+
+# Mouse
+mouse-hide-while-typing = true
+
+# Bell
+bold-is-bright = false
+
+# Shell integration
+shell-integration = detect
+
+unfocused-split-opacity = 0.95
